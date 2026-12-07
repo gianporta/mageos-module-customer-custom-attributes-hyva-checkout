@@ -6,6 +6,13 @@ and the module uses [Semantic Versioning](https://semver.org/). The version alwa
 
 For what the module does, see the [user guide](https://github.com/yuriy-boyko/mageos-module-customer-custom-attributes/blob/main/docs/guide/README.md) of the main module.
 
+## [0.1.1] - 2026-12-07
+
+Released together with the main module 0.1.1. No changes in this package.
+
+### Changed
+- `composer.json` requires the main package as `^0.1.1`. Version 0.1.1 in `composer.json` and as `setup_version` in `etc/module.xml`.
+
 ## [0.1.0] - 2026-11-23
 
 Initial version.
